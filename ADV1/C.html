@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <input type="number" id="num" placeholder="Enter a number">
+    <button onclick="calc()">Calculate</button>
+
+    <div id="results"></div>
+
+    <script>
+        const BASE = 10;
+
+        function calc() {
+            var n = Number(document.getElementById("num").value);
+            var sum = BASE + n;
+            var diff = BASE - n;
+            var prod = BASE * n;
+            var quot = n !== 0 ? BASE / n : "Infinity";
+
+            var output = "Base: " + BASE + "<br>" +
+                         "Number: " + n + "<br>" +
+                         "Sum: " + sum + "<br>" +
+                         "Difference: " + diff + "<br>" +
+                         "Product: " + prod + "<br>" +
+                         "Quotient: " + quot;
+
+            document.getElementById("results").innerHTML = output;
+        }
+    </script>
+</body>
+</html>

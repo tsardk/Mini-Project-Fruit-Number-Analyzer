@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ask Name and Number</title>
+</head>
+<body>
+    <form id="userForm">
+        <label>Enter your name:</label>
+        <input type="text" id="name">
+        <br><br>
+        <label>Enter a number:</label>
+        <input type="number" id="number">
+        <br><br>
+        <button type="submit">Submit</button>
+    </form>
+
+    <script>
+        document.getElementById("userForm").onsubmit = function(e) {
+            e.preventDefault();
+            var name = document.getElementById("name").value;
+            var num = document.getElementById("number").value;
+            alert("Hello, " + name + "! You entered the number " + num + ".");
+        }
+    </script>
+</body>
+</html>
